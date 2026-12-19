@@ -20,4 +20,4 @@ A 3D game of the Kasem Bundit University Romklao campus, made with the Godot Eng
 | F11 | Full screen |
 | Esc | Pause |
 
-This is a fan project, not an official Kasem Bundit University app.
+This is a fan game, not an official Kasem Bundit University app.
